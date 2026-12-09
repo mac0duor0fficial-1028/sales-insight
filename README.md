@@ -1,2 +1,2 @@
-# hello-git
-My practice git repo
+# sales-insight
+Repo on sales insight
