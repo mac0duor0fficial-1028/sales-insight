@@ -1,5 +1,4 @@
 # Model Evaluation Results
 
-Current Model: Mean Baseline
-RMSE: 45.20
-EOF
+Current Model: Linear Regression
+RMSE: 32.15
