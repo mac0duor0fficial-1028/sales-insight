@@ -2,8 +2,6 @@
 
 > Weekly revenue and churn analysis for the retail business.
 
-![CI](https://github.com)
-
 ## Business question
 Which regions drive revenue growth, and which customers are at risk?
 
